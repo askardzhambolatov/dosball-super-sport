@@ -28,6 +28,12 @@ This starter runs as a simple static website.
 2. Open `index.html` in a browser.
 3. For GitHub Pages, enable Pages in the repository settings and publish from the `main` branch.
 
+## DD26 — DOSBALL AI Agent Coach
+
+Open `dd26.html` to run DD26 (Dosball December 26), the interactive DOSBALL AI Agent Coach prototype. It demonstrates explainable tactical decisions, rule-aware recommendations and simulated headset voice commands without requiring a backend or API key.
+
+The prototype includes a web app manifest and offline service worker, so it can run as a standalone installable web application when served through GitHub Pages.
+
 ## Repository structure
 
 - `index.html` — main website

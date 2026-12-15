@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#061018"><meta name="description" content="DD26 — интеллектуальный AI Agent Coach для DOSBALL">
+  <title>DD26 — DOSBALL AI Agent Coach</title>
+  <link rel="manifest" href="dd26-manifest.webmanifest">
+  <link rel="icon" href="dd26-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="coach.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">D3</span><span>DOSBALL <b>DD26 • AI AGENT COACH</b></span></a><div class="status"><i></i> AGENT ONLINE</div></header>
+<main>
+  <section class="hero"><div><p class="kicker">DOSBALL DECEMBER 26 • AI AGENT COACH</p><h1>Вижу игру.<br><span>Подсказываю решение.</span></h1><p class="hero-copy">DD26 анализирует игровую ситуацию DOSBALL и передаёт короткую тактическую команду игрокам через командную гарнитуру.</p></div><div class="agent-core" aria-label="DD26 активен"><div class="orbit one"></div><div class="orbit two"></div><div class="core"><small>AI</small><b>DD</b><strong>26</strong></div></div></section>
+  <section class="match-strip"><div><small>ПЕРИОД</small><b id="periodLabel">1 / 3</b></div><div class="team"><span>🇰🇿</span><b>КАЗАХСТАН</b></div><div class="score"><button id="homeMinus">−</button><strong id="homeScore">18</strong><em>:</em><strong id="awayScore">16</strong><button id="awayPlus">+</button></div><div class="team away"><b>ФРАНЦИЯ</b><span>🇫🇷</span></div><div><small>ВРЕМЯ</small><b id="clock">08:42</b></div></section>
+  <section class="workspace">
+    <form class="panel controls" id="situationForm"><div class="panel-title"><span>01</span><div><h2>Ситуация матча</h2><p>Задайте данные, которые получает агент</p></div></div>
+      <label>Период и экипировка<select id="period"><option value="1">Период 1 — кроссовки</option><option value="2">Период 2 — роликовые коньки</option><option value="3">Период 3 — кроссовки</option></select></label>
+      <div class="cols"><label>Владение<select id="possession"><option value="ours">Наша команда</option><option value="theirs">Соперник</option></select></label><label>До конца атаки<select id="attackTime"><option value="18">18 секунд</option><option value="9">9 секунд</option><option value="4">4 секунды</option></select></label></div>
+      <label>Положение мяча <output id="distanceOutput">9 м от колец</output><input id="distance" type="range" min="2" max="22" value="9"><span class="range"><i>Кольца</i><i>Центр</i><i>Своя половина</i></span></label>
+      <label>Давление соперника <output id="pressureOutput">Высокое</output><input id="pressure" type="range" min="1" max="3" value="3"></label>
+      <div class="scenarios"><button type="button" data-scenario="counter">Контратака</button><button type="button" data-scenario="yellow">Риск жёлтой зоны</button><button type="button" data-scenario="long">Дальний удар</button><button type="button" data-scenario="defence">Защита</button></div>
+      <button class="analyze" type="submit"><span>АНАЛИЗИРОВАТЬ</span><b>→</b></button>
+    </form>
+    <section class="panel result" aria-live="polite"><div class="panel-title"><span>02</span><div><h2>Решение DD26</h2><p>Объяснимая тактическая рекомендация</p></div></div>
+      <div class="confidence"><span>УВЕРЕННОСТЬ АГЕНТА</span><b id="confidence">92%</b><div><i id="confidenceBar"></i></div></div>
+      <div class="command"><span>КОМАНДА В ГАРНИТУРУ</span><blockquote id="command">«Номер 97 — смещение вправо. Два быстрых паса. Номер 81 — удар кулаком в центральное кольцо.»</blockquote><button id="speakButton" type="button">◉ ПРОСЛУШАТЬ КОМАНДУ</button></div>
+      <div class="reasoning"><h3>Почему это решение</h3><ul id="reasons"><li><b>Дистанция:</b> команда находится вне запрещённой жёлтой зоны.</li><li><b>Давление:</b> два коротких паса снизят риск потери мяча.</li><li><b>Ценность:</b> удар кулаком может принести 2 очка.</li></ul></div>
+      <div class="telemetry"><div><small>РИСК ПОТЕРИ</small><b id="risk">28%</b></div><div><small>ЦЕЛЬ</small><b id="target">ЦЕНТР</b></div><div><small>ДЕЙСТВИЕ</small><b id="action">ПАС ×2</b></div></div>
+    </section>
+  </section>
+  <section class="pipeline"><header><span>КАК РАБОТАЕТ ПРОТОТИП</span><h2>От игровой ситуации до команды</h2></header><ol><li><b>01</b><strong>Получает данные</strong><small>мяч, игроки, время, счёт</small></li><li><b>02</b><strong>Проверяет правила</strong><small>28 правил DOSBALL</small></li><li><b>03</b><strong>Оценивает варианты</strong><small>риск, очки, позиция</small></li><li><b>04</b><strong>Передаёт команду</strong><small>только своей команде</small></li></ol></section>
+</main>
+<footer><span>DD26 • DOSBALL DECEMBER 26 • AI AGENT COACH</span><a href="index.html">Вернуться на главный сайт</a></footer>
+<script src="coach.js"></script>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => navigator.serviceWorker.register('dd26-sw.js'));
+  }
+</script>
+</body></html>

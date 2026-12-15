@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">DD26 — DOSBALL AI Agent Coach</title>
+  <defs>
+    <radialGradient id="bg" cx="38%" cy="32%" r="72%">
+      <stop offset="0" stop-color="#173c45"/>
+      <stop offset="1" stop-color="#061018"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#061018"/>
+  <circle cx="256" cy="256" r="190" fill="url(#bg)" stroke="#4ff1d2" stroke-width="8"/>
+  <circle cx="256" cy="256" r="158" fill="none" stroke="#f7c844" stroke-width="3" stroke-dasharray="8 16"/>
+  <text x="256" y="185" text-anchor="middle" fill="#4ff1d2" font-family="Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="12">AI</text>
+  <text x="256" y="302" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="112" font-weight="900">DD</text>
+  <text x="256" y="380" text-anchor="middle" fill="#f7c844" font-family="Arial, sans-serif" font-size="72" font-weight="900">26</text>
+</svg>
