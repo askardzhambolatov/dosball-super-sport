@@ -1,0 +1,19 @@
+{
+  "name": "DD26 — DOSBALL AI Agent Coach",
+  "short_name": "DD26",
+  "description": "Intelligent match coach for DOSBALL Super Sport International",
+  "start_url": "./dd26.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#061018",
+  "theme_color": "#061018",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "dd26-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
