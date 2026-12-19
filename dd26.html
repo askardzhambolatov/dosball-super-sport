@@ -7,11 +7,21 @@
   <link rel="manifest" href="dd26-manifest.webmanifest">
   <link rel="icon" href="dd26-icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="coach.css">
+  <link rel="stylesheet" href="d3-gallery.css">
 </head>
 <body>
 <header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">D3</span><span>DOSBALL <b>DD26 • AI AGENT COACH</b></span></a><div class="status"><i></i> AGENT ONLINE</div></header>
 <main>
   <section class="hero"><div><p class="kicker">DOSBALL DECEMBER 26 • AI AGENT COACH</p><h1>Вижу игру.<br><span>Подсказываю решение.</span></h1><p class="hero-copy">DD26 анализирует игровую ситуацию DOSBALL и передаёт короткую тактическую команду игрокам через командную гарнитуру.</p></div><div class="agent-core" aria-label="DD26 активен"><div class="orbit one"></div><div class="orbit two"></div><div class="core"><small>AI</small><b>DD</b><strong>26</strong></div></div></section>
+  <section class="d3-visuals" aria-labelledby="d3-visuals-title">
+    <header class="d3-visuals__header"><span>D3 • ВИЗУАЛЬНАЯ МОДЕЛЬ</span><h2 id="d3-visuals-title">DD26 и команды DOSBALL</h2></header>
+    <div class="d3-visuals__grid">
+      <figure class="d3-card d3-card--portrait"><img src="dd26-coach.png" alt="AI Agent Coach DD26 на роликовых коньках" loading="eager"><figcaption>DD26 • AI AGENT COACH</figcaption></figure>
+      <figure class="d3-card"><img src="dd26-captains.png" alt="DD26 с капитанами команд Китая и Канады" loading="lazy"><figcaption>DD26 И КАПИТАНЫ КИТАЯ И КАНАДЫ</figcaption></figure>
+      <figure class="d3-card d3-card--wide"><img src="team-china.png" alt="Команда DOSBALL Китая в золотой форме D3" loading="lazy"><figcaption>CHINA • DOSBALL TEAM</figcaption></figure>
+      <figure class="d3-card d3-card--wide"><img src="team-canada.png" alt="Команда DOSBALL Канады в красно-белой форме D3" loading="lazy"><figcaption>CANADA • DOSBALL TEAM</figcaption></figure>
+    </div>
+  </section>
   <section class="match-strip"><div><small>ПЕРИОД</small><b id="periodLabel">1 / 3</b></div><div class="team"><span>🇰🇿</span><b>КАЗАХСТАН</b></div><div class="score"><button id="homeMinus">−</button><strong id="homeScore">18</strong><em>:</em><strong id="awayScore">16</strong><button id="awayPlus">+</button></div><div class="team away"><b>ФРАНЦИЯ</b><span>🇫🇷</span></div><div><small>ВРЕМЯ</small><b id="clock">08:42</b></div></section>
   <section class="workspace">
     <form class="panel controls" id="situationForm"><div class="panel-title"><span>01</span><div><h2>Ситуация матча</h2><p>Задайте данные, которые получает агент</p></div></div>
