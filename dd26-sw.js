@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dd26-d3-v2';
+const CACHE_NAME = 'dd26-d3-v3';
 const APP_FILES = [
   './dd26.html',
   './coach.css',
