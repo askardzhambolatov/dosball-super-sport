@@ -146,7 +146,10 @@ document.querySelectorAll('.lang-btn').forEach(b=>b.addEventListener('click',()=
 setLang(localStorage.getItem('dosballLang')||'en');
 
 // Local DOSBALL videos: videos/video01.mp4 ... video20.mp4. Missing files remain hidden.
-const vg=document.getElementById('autoVideoGrid');for(let i=1;i<=20;i++){const n=String(i).padStart(2,'0');const c=document.createElement('article');c.className='media-card';const v=document.createElement('video');v.controls=true;v.preload='metadata';v.src=`videos/video${n}.mp4`;const p=document.createElement('p');p.textContent=`DOSBALL Video ${n}`;v.addEventListener('loadedmetadata',()=>c.classList.add('ready'),{once:true});c.append(v,p);vg.appendChild(c)}
+const videoTitles={
+  '01':'DD26 AI Coach — решающий трёхочковый удар капитана ОАЭ №94'
+};
+const vg=document.getElementById('autoVideoGrid');for(let i=1;i<=20;i++){const n=String(i).padStart(2,'0');const c=document.createElement('article');c.className='media-card';const v=document.createElement('video');v.controls=true;v.preload='metadata';v.playsInline=true;v.src=`video${n}.mp4`;const p=document.createElement('p');p.textContent=videoTitles[n]||`DOSBALL Video ${n}`;v.addEventListener('loadedmetadata',()=>c.classList.add('ready'),{once:true});c.append(v,p);vg.appendChild(c)}
 
 // ONE unified gallery — exact repository filenames, no thematic categories and no directory scanning.
 const lb=document.getElementById('lightbox'),lbi=lb.querySelector('img');
